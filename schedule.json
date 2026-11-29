@@ -384,6 +384,12 @@
       "day": "wed",
       "lesson": 7,
       "cancel": true
+    },
+    {
+      "week": "2026-11-30",
+      "day": "mon",
+      "lesson": 5,
+      "room": "404"
     }
   ]
 }
