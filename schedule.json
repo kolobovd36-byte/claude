@@ -390,6 +390,50 @@
       "day": "mon",
       "lesson": 5,
       "room": "404"
+    },
+    {
+      "week": "2026-12-03",
+      "day": "thu",
+      "lesson": 1,
+      "subject": "Химия",
+      "room": "307",
+      "teacher": "Лидия Николаевна"
+    },
+    {
+      "week": "2026-12-03",
+      "day": "thu",
+      "lesson": 2,
+      "subject": "Литература",
+      "room": "303",
+      "teacher": "Галина Алексеевна"
+    },
+    {
+      "week": "2026-12-03",
+      "day": "thu",
+      "lesson": 3,
+      "subject": "Физика",
+      "room": "408",
+      "teacher": "Нина Евгеньевна"
+    },
+    {
+      "week": "2026-12-03",
+      "day": "thu",
+      "lesson": 5,
+      "subject": "Тер. вер",
+      "room": "304",
+      "teacher": "Ирина Юрьевна"
+    },
+    {
+      "week": "2026-12-03",
+      "day": "thu",
+      "lesson": 6,
+      "cancel": true
+    },
+    {
+      "week": "2026-12-03",
+      "day": "thu",
+      "lesson": 7,
+      "cancel": true
     }
   ]
 }
